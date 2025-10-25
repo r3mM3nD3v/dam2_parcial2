@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430143423403",
+    "project_id": "parcial2-39d5d",
+    "storage_bucket": "parcial2-39d5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430143423403:android:7ca35ecbe56272ccf988ee",
+        "android_client_info": {
+          "package_name": "com.dam2.parcial2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0qMhznkGKvPowdX5bPREpNTFHHGw29OQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

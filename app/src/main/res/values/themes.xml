@@ -1,0 +1,19 @@
+<resources>
+    <!-- tema normal de la app -->
+    <style name="Theme.Parcial2" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/black</item>
+    </style>
+
+    <!-- tema del Splash (SplashActivity) -->
+    <style name="Theme.Parcial2.Splash" parent="Theme.SplashScreen">
+        <!-- fondo del splash -->
+        <item name="windowSplashScreenBackground">@android:color/white</item>
+        <!-- icono centrado  -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <!-- duración mínima del splash en ms -->
+        <item name="windowSplashScreenAnimationDuration">400</item>
+        <!-- tema que se aplicará después del splash -->
+        <item name="postSplashScreenTheme">@style/Theme.Parcial2</item>
+    </style>
+</resources>
+
